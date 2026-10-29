@@ -94,16 +94,16 @@ function render() {
 
   if (stage === "done") {
     document.getElementById("text").textContent = "Results";
-    const rows = server.summary.map(s => `<tr><td>${s.key}</td><td>${fmt(s.old_phase_x_empty, 1)}x</td>
+    const rows = server.summary.map(s => `<tr><td>${s.key}</td><td>${fmt(s.presence_x_empty, 1)}x</td><td>${fmt(s.old_phase_x_empty, 1)}x</td>
       <td>${fmt(s.spread3_x_empty, 1)}x</td><td>${fmt(s.direct3_x_empty, 1)}x</td><td>${fmt(s.breath_ratio, 0)}</td></tr>`).join("");
     const g = server.suggest, yes = ok => ok ? '<span class="good">separable</span>' : '<span class="bad">overlapping</span>';
     const other = g.other_room_spread3_separable === undefined ? "" :
       `Other room vs empty: old phase ${yes(g.other_room_old_phase_separable)}, 3 s spread ${yes(g.other_room_spread3_separable)},
        direct 3 s ${yes(g.other_room_direct3_separable)}<br>`;
-    main.innerHTML = `<table><tr><th>step</th><th>old</th><th>3 s</th><th>direct 3 s</th><th>breath</th></tr>${rows}</table>
-      <div style="color:var(--muted);font-size:13px">old phase, 3 s spread and direct 3 s as multiples of the empty room</div>
+    main.innerHTML = `<table><tr><th>step</th><th>move</th><th>old</th><th>3 s</th><th>direct 3 s</th><th>breath</th></tr>${rows}</table>
+      <div style="color:var(--muted);font-size:13px">move (detector value), old phase, 3 s spread and direct 3 s as multiples of the empty room</div>
       <div class="sug">${other}
-      Movement threshold: <b>${fmt(g.movement_threshold, 4)}</b> (${fmt(g.movement_x_empty, 1)}x empty), ${yes(g.movement_separable)}<br>
+      Movement threshold (MOVE_THRESHOLD in trx.py): <b>${fmt(g.movement_threshold, 4)}</b> (${fmt(g.movement_x_empty, 1)}x empty), ${yes(g.movement_separable)}<br>
       Breathing threshold (3 s spread): <b>${fmt(g.breath_spread_threshold, 4)}</b> (${fmt(g.breath_spread_x_empty, 1)}x empty), ${yes(g.breath_separable)}<br>
       Breath ratio: empty up to ${fmt(g.breath_ratio_empty_max, 1)}, standing still at least ${fmt(g.breath_ratio_still_min, 1)}<br>
       <span style="color:var(--muted)">Saved: ${server.file}</span></div>`;

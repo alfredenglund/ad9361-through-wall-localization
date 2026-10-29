@@ -1,1 +1,6 @@
 brief.md
+
+# raw IQ from calibrate.py: several GB per run, keep out of git
+calibration/*/raw/
+# raw IQ from trx.py recordings: large, keep out of git
+recordings/*/raw/

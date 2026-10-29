@@ -1,0 +1,15 @@
+{
+  "lo_hz": 5800000000,
+  "tx_gain": 0,
+  "rx_buffer": 262144,
+  "learned_at": "2026-10-20 19:07:01",
+  "recording": "recordings\\20261020_190631_learn_empty",
+  "buffers": 230,
+  "empty_median": 1.3130879035820304,
+  "empty_p99": 5.5281158329647555,
+  "noise_limit": 6.357333207909468,
+  "presence_median": 0.027521180665582255,
+  "presence_windows": 153,
+  "presence_margin_db": 7.0,
+  "presence_limit": 0.1379326440393954
+}

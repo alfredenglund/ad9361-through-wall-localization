@@ -1,0 +1,76 @@
+{
+  "started": "2026-10-18 18:16:07",
+  "uri": "usb:5.1.5",
+  "fs": 2000000,
+  "n": 1024,
+  "tone_bin": 102,
+  "tone_hz": 199218.75,
+  "lo_hz": 2480000000,
+  "rx_gain": [
+    40.0,
+    40.0
+  ],
+  "tx_gain": -10.0,
+  "rx_rf_bandwidth": 600000,
+  "rx_buffer": 1048576,
+  "tone_amplitude": 16384,
+  "raw_dtype": "int16",
+  "raw_layout": "(channel, sample, I/Q)",
+  "steps": [
+    {
+      "key": "empty",
+      "text": "Leave. Go behind the metal door and close it.",
+      "settle_s": 20,
+      "record_s": 30
+    },
+    {
+      "key": "still_2m",
+      "text": "Stand completely still about 2 m in front of the receivers. Arms down, breathe normally.",
+      "settle_s": 10,
+      "record_s": 30
+    },
+    {
+      "key": "still_5m",
+      "text": "Stand completely still about 5 m in front of the receivers. Arms down, breathe normally.",
+      "settle_s": 10,
+      "record_s": 30
+    },
+    {
+      "key": "walking",
+      "text": "Walk around the room at a normal pace.",
+      "settle_s": 5,
+      "record_s": 20
+    },
+    {
+      "key": "walking_slow",
+      "text": "Walk slowly, small steps.",
+      "settle_s": 5,
+      "record_s": 20
+    },
+    {
+      "key": "other_still",
+      "text": "Other room: go into the bathroom, close the door. Stand completely still, breathe normally.",
+      "settle_s": 20,
+      "record_s": 30
+    },
+    {
+      "key": "other_moving",
+      "text": "Other room: stay in the bathroom, move around normally.",
+      "settle_s": 5,
+      "record_s": 20
+    },
+    {
+      "key": "empty2",
+      "text": "Leave again. Behind the door, close it.",
+      "settle_s": 20,
+      "record_s": 30
+    }
+  ],
+  "libiio": [
+    0,
+    25,
+    "b6028fd"
+  ],
+  "pyadi_iio": "0.0.21",
+  "temp_start_c": 45.614
+}

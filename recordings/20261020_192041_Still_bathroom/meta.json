@@ -1,0 +1,65 @@
+{
+  "name": "Still bathroom",
+  "started": "2026-10-20 19:20:41",
+  "lo_hz": 5800000000,
+  "fs": 2000000,
+  "n": 1024,
+  "tone_bin": 102,
+  "rx_buffer": 262144,
+  "tx_gain": 0,
+  "rx_gain": 40,
+  "dir_window": 2.0,
+  "noise_limit": 1.5898287372399358,
+  "empty_ref": {
+    "lo_hz": 5800000000,
+    "tx_gain": 0,
+    "rx_buffer": 262144,
+    "learned_at": "2026-10-20 19:18:24",
+    "recording": "recordings\\20261020_191754_learn_empty",
+    "buffers": 230,
+    "empty_median": 1.2824649082239463,
+    "empty_p99": 1.3824597715129878,
+    "noise_limit": 1.5898287372399358,
+    "presence_median": 2.7443728567830894e-05,
+    "presence_windows": 153,
+    "presence_margin_db": 7.0,
+    "presence_limit": 0.00013754446401328908
+  },
+  "min_coherence": 0.5,
+  "min_agreement": 0.6,
+  "presence": {
+    "move_median": 5,
+    "window_s": 10.0,
+    "drift_s": 2.5,
+    "band_hz": [
+      0.15,
+      0.6
+    ],
+    "margin_db": 7.0,
+    "decide_s": 30.0,
+    "share": 0.5,
+    "limit": 0.00013754446401328908,
+    "empty_median": 2.7443728567830894e-05
+  },
+  "angles": "in data.csv: as seen from the antennas; figure: as the page showed it",
+  "page_view_flipped": false,
+  "summary": {
+    "buffers": 230,
+    "seconds": 30.016,
+    "mu_ratio_median": 0.006814882446913244,
+    "mu_ratio_p90": 0.01600369908799053,
+    "movement_share": 0.06086956521739131,
+    "votes": 14,
+    "live_direction_share": 0.20869565217391303,
+    "recording_direction": -35.0,
+    "recording_agreement": 1.0,
+    "live_direction_median": -35.0,
+    "live_direction_p25": -36.0,
+    "live_direction_p75": -35.0
+  },
+  "files": {
+    "raw/NNNNNN.npy": "untouched IQ samples per buffer (row idx in data.csv), int16 (2, n, I/Q)",
+    "h.npz": "h0/h1 per 1024-sample chunk for every buffer, independent of any detection",
+    "data.csv": "per-buffer measurements; columns moving, voted, weight, direction, agreement, n_votes, moving_filtered, presence are the live detector's decisions with the settings above"
+  }
+}

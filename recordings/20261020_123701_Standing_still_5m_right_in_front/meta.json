@@ -1,0 +1,31 @@
+{
+  "name": "Standing still 5m right in front",
+  "started": "2026-10-20 12:36:31",
+  "lo_hz": 2480000000,
+  "fs": 2000000,
+  "n": 1024,
+  "tone_bin": 102,
+  "rx_buffer": 262144,
+  "tx_gain": 0,
+  "rx_gain": 40,
+  "dir_window": 2.0,
+  "noise_ratio": 1.5,
+  "min_coherence": 0.5,
+  "min_agreement": 0.6,
+  "angles": "in data.csv: as seen from the antennas; figure: as the page showed it",
+  "page_view_flipped": false,
+  "summary": {
+    "buffers": 230,
+    "seconds": 30.015,
+    "mu_ratio_median": 0.0028434133574510713,
+    "mu_ratio_p90": 0.004073412611153238,
+    "movement_share": 0.39565217391304347,
+    "votes": 87,
+    "live_direction_share": 0.9347826086956522,
+    "recording_direction": -2.0,
+    "recording_agreement": 1.0,
+    "live_direction_median": -2.0,
+    "live_direction_p25": -3.0,
+    "live_direction_p75": -1.0
+  }
+}

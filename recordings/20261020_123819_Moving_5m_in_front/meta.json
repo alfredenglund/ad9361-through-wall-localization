@@ -1,0 +1,31 @@
+{
+  "name": "Moving 5m in front",
+  "started": "2026-10-20 12:37:49",
+  "lo_hz": 2480000000,
+  "fs": 2000000,
+  "n": 1024,
+  "tone_bin": 102,
+  "rx_buffer": 262144,
+  "tx_gain": 0,
+  "rx_gain": 40,
+  "dir_window": 2.0,
+  "noise_ratio": 1.5,
+  "min_coherence": 0.5,
+  "min_agreement": 0.6,
+  "angles": "in data.csv: as seen from the antennas; figure: as the page showed it",
+  "page_view_flipped": false,
+  "summary": {
+    "buffers": 230,
+    "seconds": 30.016,
+    "mu_ratio_median": 0.021244772796041193,
+    "mu_ratio_p90": 0.036552784506130774,
+    "movement_share": 1.0,
+    "votes": 227,
+    "live_direction_share": 1.0,
+    "recording_direction": 4.0,
+    "recording_agreement": 0.9939249029287145,
+    "live_direction_median": 4.0,
+    "live_direction_p25": 3.0,
+    "live_direction_p75": 7.0
+  }
+}

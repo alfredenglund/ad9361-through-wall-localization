@@ -1,8 +1,10 @@
 """Tiny web page with a live graph, so rx.py can be watched from a phone on the same WiFi."""
+import inspect
 import json
 import socket
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlsplit
 
 PAGE = """<!doctype html>
 <html><head>
@@ -104,7 +106,8 @@ def start(get_data, port=8000, page=PAGE, actions=None):
     """Serve a page in a background thread.
 
     get_data() returns a JSON-able dict for /data. actions maps extra paths (e.g. "/start")
-    to functions that are called when the page requests them.
+    to functions that are called when the page requests them. A function that takes one
+    argument gets the query parameters as a dict, e.g. /rec_start?name=x -> {"name": "x"}.
     """
     actions = actions or {}
 
@@ -114,7 +117,11 @@ def start(get_data, port=8000, page=PAGE, actions=None):
             if path == "/data":
                 body, ctype = json.dumps(get_data()).encode(), "application/json"
             elif path in actions:
-                actions[path]()
+                fn = actions[path]
+                if inspect.signature(fn).parameters:      # wants the query parameters
+                    fn({k: v[0] for k, v in parse_qs(urlsplit(self.path).query).items()})
+                else:
+                    fn()
                 body, ctype = b'{"ok": true}', "application/json"
             else:
                 body, ctype = page.encode(), "text/html; charset=utf-8"
