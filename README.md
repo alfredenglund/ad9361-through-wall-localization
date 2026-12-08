@@ -59,7 +59,3 @@ Don't run two of these at the same time. They use the same board, and two transm
 ![Band survey](figures/band_survey_2_4_vs_5_8.png)
 ![Presence at 2.4 vs 5.8 GHz](figures/presence_2_4_vs_5_8.png)
 ![Direction results](figures/direction_table.png)
-
-## Note on AI use
-
-AI use was allowed in this project. The radio and signal processing in [trx.py](trx.py) are my own work. Some helper modules (detection, recording, the web page, reprocessing and the figure scripts) were written with AI assistance (Claude), and each of those files says so at the top.
