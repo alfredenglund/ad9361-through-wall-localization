@@ -4,3 +4,7 @@ brief.md
 calibration/*/raw/
 # raw IQ from trx.py recordings: large, keep out of git
 recordings/*/raw/
+
+# Python bytecode
+__pycache__/
+*.pyc
